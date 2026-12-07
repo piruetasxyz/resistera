@@ -522,7 +522,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "fab-rev-a/",
+      "plot": "../resistera-v-0-rev-a-fab/",
       "specctra_dsn": "",
       "vrml": ""
     },
