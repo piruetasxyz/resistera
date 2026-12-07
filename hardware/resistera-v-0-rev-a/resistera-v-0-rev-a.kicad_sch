@@ -5,8 +5,8 @@
 	(uuid "133ce157-3ad7-426f-8dd2-e36c9d28b303")
 	(paper "A4")
 	(title_block
-		(title "muestrario v0.1")
-		(date "2026-11-21")
+		(title "resistera v0.1")
+		(date "2026-12-07")
 		(rev "rev-a")
 		(company "piruetas SpA")
 	)
